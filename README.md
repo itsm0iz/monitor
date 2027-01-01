@@ -1,5 +1,7 @@
 # Study Monitor
 
+[![Build](https://github.com/itsm0iz/monitor/actions/workflows/build.yml/badge.svg)](https://github.com/itsm0iz/monitor/actions/workflows/build.yml)
+
 A tiny Windows tray app that times your study sessions out loud and calls you out when you slack off.
 
 - **Start/stop** with the big button, the tray icon, or **Ctrl+Alt+S** from anywhere (even in a game).
